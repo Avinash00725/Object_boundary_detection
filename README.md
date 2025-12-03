@@ -22,3 +22,9 @@ The system measures **distance between fingertip and object boundary** and label
 | SAFE      | Hand far                            | Green   |
 | WARNING   | Hand near                           | Yellow  |
 | DANGER    | Touching / extremely close          | Red     |
+
+| State     | Condition |
+|-----------|-----------|
+| SAFE      | ratio > 0.6 |
+| WARNING   | 0.3 < ratio ≤ 0.6 |
+| DANGER    | ratio ≤ 0.3 **OR** distance = 0 |
