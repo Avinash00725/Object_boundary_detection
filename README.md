@@ -14,8 +14,6 @@ The project aims to demonstrate:
   - **DANGER** – hand touching or extremely close  
 
 This project is built with **OpenCV + NumPy**, and runs on Linux, Windows, or macOS.
-
----
 The system measures **distance between fingertip and object boundary** and labels:
 | State     | Meaning                            | Color   |
 |-----------|-------------------------------------|---------|
