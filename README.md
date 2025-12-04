@@ -15,14 +15,8 @@ The project aims to demonstrate:
 
 This project is built with **OpenCV + NumPy**, and runs on Linux, Windows, or macOS.
 The system measures **distance between fingertip and object boundary** and labels:
-| State     | Meaning                            | Color   |
-|-----------|-------------------------------------|---------|
-| SAFE      | Hand far                            | Green   |
-| WARNING   | Hand near                           | Yellow  |
-| DANGER    | Touching / extremely close          | Red     |
-
-| State     | Condition |
-|-----------|-----------|
-| SAFE      | ratio > 0.6 |
-| WARNING   | 0.3 < ratio ≤ 0.6 |
-| DANGER    | ratio ≤ 0.3 **OR** distance = 0 |
+| State     | Meaning                            | Color   | Condition |
+|-----------|-------------------------------------|---------|-----------|
+| SAFE      | Hand far                            | Green   |  ratio > 0.6 |
+| WARNING   | Hand near                           | Yellow  | 0.3 < ratio ≤ 0.6 |
+| DANGER    | Touching / extremely close          | Red     | ratio ≤ 0.3 **OR** distance = 0 |
